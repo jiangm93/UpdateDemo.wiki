@@ -1,5 +1,6 @@
 Welcome to the UpdateDemo wiki!
-
+![](https://github.com/jiangm93/wiki/blob/master/appupdate2.png)
+![](https://github.com/jiangm93/wiki/blob/master/appupdate1.png)
 How to
 
 To get a Git project into your build:
